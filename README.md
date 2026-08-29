@@ -23,4 +23,10 @@ No background image is bundled with this repo (to avoid redistributing third-par
 
 ## Install
 
-Via the Omarchy menu: `Super + Space` → *Install > Style > Theme* → paste this repo's URL.
+Via the terminal:
+
+```
+omarchy theme install https://github.com/osungjinwoo/omarchy-glass-black
+```
+
+Or via the Omarchy menu: `Super + Space` → *Install > Style > Theme* → paste this repo's URL.
