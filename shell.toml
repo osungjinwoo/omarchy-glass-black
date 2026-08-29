@@ -1,0 +1,131 @@
+# iOS Glass shell surfaces: frosted/translucent bar, menu, popups.
+# See /usr/share/omarchy/default/themed/shell.toml.tpl for the full key
+# reference -- this file replaces that generated one for this theme.
+
+[bar]
+background       = "#1B1E23"
+background-alpha = 0.28
+text             = "#F2F3F5"
+active           = "#FF453A"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(7c93acdd)"
+active-border-foreground = "rgba(f2f3f5dd)"
+
+[controls]
+normal-color        = "#F2F3F5"
+normal-fill-alpha   = 0.04
+normal-border       = "#F2F3F5"
+normal-border-width = 1
+normal-border-alpha = 0.4
+hover-cursor-color        = "#F2F3F5"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#F2F3F5"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.25
+focus-color        = "#F2F3F5"
+focus-fill-alpha   = 0.08
+focus-border       = "#F2F3F5"
+focus-border-width = 1
+focus-border-alpha = 0.25
+selected-color        = "#F2F3F5"
+selected-fill-alpha   = 0.18
+selected-border       = "#F2F3F5"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#1B1E23"
+background-alpha = 0.3
+text             = "#F2F3F5"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#1B1E23"
+background-alpha = 0.35
+text             = "#F2F3F5"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#1B1E23"
+background-alpha = 0.32
+text             = "#F2F3F5"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#7C93AC"
+
+[launcher]
+background                = "#1B1E23"
+background-alpha          = 0.28
+text                      = "#F2F3F5"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#1B1E23"
+scrim-alpha               = 0.4
+selected-background       = "#F2F3F5"
+selected-background-alpha = 0.08
+selected-text             = "#7C93AC"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.25
+
+[menu]
+background                = "#1B1E23"
+background-alpha          = 0.28
+text                      = "#F2F3F5"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#1B1E23"
+scrim-alpha               = 0.4
+selected-background       = "#F2F3F5"
+selected-background-alpha = 0.08
+selected-text             = "#7C93AC"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.25
+
+[polkit]
+background       = "#1B1E23"
+background-alpha = 0.4
+text             = "#F2F3F5"
+text-error       = "#FF453A"
+border           = "hyprland.active-border"
+border-error     = "#FF453A"
+border-alpha     = 1.0
+scrim            = "#1B1E23"
+scrim-alpha      = 0.5
+accent           = "#7C93AC"
+
+[lock]
+background       = "#1B1E23"
+background-alpha = 0.38
+text             = "#F2F3F5"
+placeholder      = "#64666A"
+text-error       = "#FF453A"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#FF453A"
+border-alpha     = 1.0
+selection        = "#7C93AC"
+selection-alpha  = 0.45
+
+[image-picker]
+scrim                   = "#1B1E23"
+scrim-alpha             = 0.5
+text                    = "#F2F3F5"
+selected-border         = "#7C93AC"
+selected-border-alpha   = 1.0
+unselected-border       = "#F2F3F5"
+unselected-border-alpha = 0.28
