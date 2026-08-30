@@ -7,7 +7,7 @@ A dark [Omarchy](https://omarchy.org) theme built to feel like iOS's Control Cen
 ## Highlights
 
 - Base palette straight from iOS system colors (`#FF453A` red, `#0A84FF` blue, `#30D158` green, etc.) on a `#1B1E23` near-black background
-- 20px rounded corners with high rounding power for that iOS-widget curve, 60px/10-pass blur, soft drop shadows
+- 20px rounded corners with high rounding power for that iOS-widget curve, 10px/4-pass blur, soft drop shadows
 - Translucent bar, launcher, notifications, lock screen, and popups all matched to the same glass material with native Hyprland layer blur as a fallback if the plugin isn't loaded
 - Animated gradient border on the active window (`#7c93ac` → `#a8b4c0` at 45°)
 
