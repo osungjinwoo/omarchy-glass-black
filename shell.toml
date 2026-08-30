@@ -4,7 +4,7 @@
 
 [bar]
 background       = "#1B1E23"
-background-alpha = 0.28
+background-alpha = 0.3
 text             = "#F2F3F5"
 active           = "#FF453A"
 scale-with-font  = true
@@ -55,14 +55,14 @@ border-alpha     = 1.0
 
 [tooltip]
 background       = "#1B1E23"
-background-alpha = 0.35
+background-alpha = 0.3
 text             = "#F2F3F5"
 border           = "hyprland.active-border-foreground"
 border-alpha     = 1.0
 
 [notifications]
 background       = "#1B1E23"
-background-alpha = 0.32
+background-alpha = 0.3
 text             = "#F2F3F5"
 border           = "hyprland.active-border"
 border-alpha     = 1.0
@@ -70,7 +70,7 @@ countdown        = "#7C93AC"
 
 [launcher]
 background                = "#1B1E23"
-background-alpha          = 0.28
+background-alpha          = 0.3
 text                      = "#F2F3F5"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
@@ -84,7 +84,7 @@ selected-border-alpha     = 0.25
 
 [menu]
 background                = "#1B1E23"
-background-alpha          = 0.28
+background-alpha          = 0.3
 text                      = "#F2F3F5"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
@@ -98,7 +98,7 @@ selected-border-alpha     = 0.25
 
 [polkit]
 background       = "#1B1E23"
-background-alpha = 0.4
+background-alpha = 0.3
 text             = "#F2F3F5"
 text-error       = "#FF453A"
 border           = "hyprland.active-border"
@@ -110,7 +110,7 @@ accent           = "#7C93AC"
 
 [lock]
 background       = "#1B1E23"
-background-alpha = 0.38
+background-alpha = 0.3
 text             = "#F2F3F5"
 placeholder      = "#64666A"
 text-error       = "#FF453A"
